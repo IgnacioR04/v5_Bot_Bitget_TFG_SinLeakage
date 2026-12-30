@@ -1,6 +1,6 @@
 {
-  "runs": 11767,
-  "last_run": "2026-12-30T17:56:40.664934+00:00",
+  "runs": 11768,
+  "last_run": "2026-12-30T23:12:46.856385+00:00",
   "paused": true,
   "pause_reason": "DRAWDOWN > 50%",
   "consecutive_errors": 0,
